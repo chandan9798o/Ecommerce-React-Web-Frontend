@@ -21,7 +21,7 @@ function App() {
           <Route path="/Contact" element={<Contact/>}></Route>
           <Route path="/About" element={<About/>}></Route>
           <Route path="/Product" element={<ProductCard/>}></Route>
-          <Route path="/Product/:pid" element={<ProductDetails/>}></Route>
+          <Route path="/Product/:Pid" element={<ProductDetails/>}></Route>
           <Route path="/ProductAPI" element={<ProductApi/>}></Route>
           <Route path="*" element={<Error404/>}></Route>
         </Route>
